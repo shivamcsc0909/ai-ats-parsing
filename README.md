@@ -97,3 +97,4 @@ IMAP Errors: Verify Gmail IMAP is enabled (Google Account → Data & privacy →
 Authentication Errors: Ensure 2FA is enabled and you’re using the correct App Password.
 
 Dependency Issues: Run pip install --upgrade -r requirements.txt to reinstall.
+# resume_scorer
