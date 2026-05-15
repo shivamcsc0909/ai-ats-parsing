@@ -98,3 +98,4 @@ Authentication Errors: Ensure 2FA is enabled and you’re using the correct App 
 
 Dependency Issues: Run pip install --upgrade -r requirements.txt to reinstall.
 # resume_scorer
+# ai-ats-parsing
